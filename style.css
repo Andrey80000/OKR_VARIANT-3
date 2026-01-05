@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#task-add {
+    background-color: lightblue;
+    width: max-content;
+    padding: 20px;
+    margin: 5px 0 20px;
+    border: 2px solid lightgray;
+    border-radius: 15px;
+}
+
+#task-add p {
+    padding: 5px;
+    margin-bottom: 10px;
+    background-color: whitesmoke;
+    border-radius: 5px;
+    text-align: center;
+}
+
+#task-add #task-add-input {
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 10px;
+    width: 500px;
+}
+
+#task-add button {
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    width: 100px;
+}
+
+.task-list-head {
+    background-color: white;
+    padding: 5px 0 5px;
+    margin: 10px 5px 5px;
+    border: 2px solid lightblue;
+    border-radius: 15px;
+    text-align: center;
+    width: 570px;
+}
+
+#task-list {
+    width: 550px;
+    height: max-content;
+    background-color: lightblue;
+    padding: 10px;
+    margin: 10px 5px 5px;
+    border: 2px solid lightblue;
+    border-radius: 15px;
+}
+
+#task-list .task-div {
+    background-color: white;
+    padding: 10px 5px 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+#task-list .task-div .task-input {
+    margin-left: 10px;
+}
+
+#task-list .task-div .task-label {
+    margin-left: 5px;
+}
+
+#task-list .task-div .task-delete {
+    float: right;
+    margin-right: 20px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px 5px;
+}
